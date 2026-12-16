@@ -1,16 +1,36 @@
-## Hi there 👋
+# Alexssandra Sampaio Fernandes
 
-<!--
-**sampaioalex-2007/sampaioalex-2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Olá! Sou estudante de desenvolvimento Front-end no Programa Trilhas.
 
-Here are some ideas to get you started:
+Estou em constante aprendizado e desenvolvendo projetos para aprimorar minhas habilidades em programação e criação de interfaces web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias e conhecimentos
+
+- HTML
+- CSS
+- JavaScript
+- React
+- TypeScript
+- Git e GitHub
+
+## Meus projetos
+
+### Formulário de Inscrição
+
+Projeto desenvolvido em dupla durante o Programa Trilhas, com foco na criação e validação de um formulário de cadastro, utilizando HTML, CSS e JavaScript.
+
+[Ver projeto no GitHub](https://github.com/sampaioalex-2007/desafio-formulario-trilhas)
+
+### Minhas Tarefas
+
+Aplicação de lista de tarefas desenvolvida durante as aulas do Programa Trilhas, utilizando React, TypeScript e CSS.
+
+[Ver projeto no GitHub](https://github.com/sampaioalex-2007/minhas-tarefas)
+
+## Meu portfólio
+
+[Acesse meu portfólio online](https://sampaioalex-2007.github.io/meu-portfolio/)
+
+## Contato
+
+- GitHub: [sampaioalex-2007](https://github.com/sampaioalex-2007)
